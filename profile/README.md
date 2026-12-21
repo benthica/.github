@@ -23,6 +23,6 @@
 ### Ecosystem Repositories
 - **[`yantna/yant`](https://github.com/yantna/yant)** — Zero-dependency Pure Rust compiler &rarr; strict ISO C99 across Linux, macOS, and Windows.
 - **[`yantna/kala`](https://github.com/yantna/kala)** — Deterministic, verifiable machine learning framework written in Yant with pure `uses []` kernels, `pre`/`post` contracts, and RFC 7693 BLAKE2b-256 tamper-proof checkpoints.
-- **[`yantna/seabox`](https://github.com/yantna/seabox)** — Capability-bounded autonomous ML caretaker (*Swimmer*) swimming across scoped `FS.Read` / `Net.Https` channels with `uncertain[T]`, `E247` Capability Ratchet, BLAKE2b seals, formal proof contracts, and deterministic offline replay.
+- **[`yantna/seabox`](https://github.com/yantna/seabox)** — Living, capability-bounded autonomous ML caretaker (*Swimmer*) — heartbeat vitals, deterministic online genome learning, persistent memory, immune system &amp; antibody memory, scoped `FS.Read` / `Net.Https` channels, `uncertain[T]`, `E247` Capability Ratchet, formal proofs, and deterministic offline replay.
 - **[`yantna/showcase`](https://github.com/yantna/showcase)** — Production reference apps: Zero-Trust AI Agent Sandbox (`AI.Infer` + `untrusted[T]` + `uncertain[T]` + `Human.Approve`) and Honey Encryption &amp; Canary Deception Vault.
 - **[`yantna/homebrew-tap`](https://github.com/yantna/homebrew-tap)** — Official Homebrew tap (`brew install yantna/tap/yant`) for macOS and Linux.
