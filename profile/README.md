@@ -5,18 +5,19 @@
 <h2 align="center">yantna — AI-Native Systems &amp; Provable Security</h2>
 
 <p align="center">
-  Building <strong><a href="https://github.com/yantna/yant">Yant</a></strong> — an AI-native (90/10) systems programming language compiling to strict ISO C99 with static scoped capabilities, audited cryptography, active AI deception, and bounded autonomy.
+  Building <strong><a href="https://github.com/yantna/yant">Yant</a></strong> and <strong><a href="https://github.com/yantna/kala">Kala</a></strong> — an AI-native (90/10) systems programming language and deterministic, verifiable ML engine with static scoped capabilities, audited C99 cryptography, active AI deception, and bounded autonomy.
 </p>
 
 <p align="center">
-  <a href="https://github.com/yantna/yant">Compiler &amp; Runtime</a> &middot;
+  <a href="https://github.com/yantna/yant">Yant Compiler</a> &middot;
+  <a href="https://github.com/yantna/kala">Kala Verifiable ML</a> &middot;
   <a href="https://yantna.github.io/yant/">Docs (EN)</a> &middot;
   <a href="https://yantna.github.io/yant/th/">คู่มือ (TH)</a> &middot;
-  <a href="https://github.com/yantna/yant/releases/latest">Releases</a> &middot;
-  <a href="https://github.com/yantna/yant/blob/main/.agents/skills/yant/SKILL.md">AI Agent Skill</a>
+  <a href="https://github.com/yantna/yant/releases/latest">Releases</a>
 </p>
 
 ---
 
-### Featured Project
+### Featured Projects
 - **[`yantna/yant`](https://github.com/yantna/yant)** — Zero-dependency Pure Rust compiler &rarr; strict ISO C99 across Linux, macOS, and Windows.
+- **[`yantna/kala`](https://github.com/yantna/kala)** — Deterministic, verifiable machine learning framework written in Yant with pure `uses []` kernels, `pre`/`post` contracts, and RFC 7693 BLAKE2b-256 tamper-proof checkpoints.
