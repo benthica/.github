@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yantna/yant/main/assets/yant_banner.jpg" alt="Yant — AI-Native Systems Language" width="100%">
+  <img src="https://raw.githubusercontent.com/yantna/.github/main/profile/assets/yantna_banner.jpg" alt="Yantna — AI-Native Systems & Provable Security" width="100%">
 </p>
 
 <h2 align="center">Yant AI-Native Systems &amp; Provable Security</h2>
