@@ -21,6 +21,35 @@
 
 ---
 
+### Ecosystem Map
+
+```mermaid
+graph LR
+  Y["Yant Compiler (v2.7.0)<br/>Pure Rust -> ISO C99"]
+  K["Kala<br/>Deterministic ML"]
+  SB["Seabox (v0.8.0)<br/>Autonomous Swimmers"]
+  SO["Sonar (v0.2.0)<br/>PQC Acoustic Dialect"]
+  SH["Showcase<br/>Sandbox & Deception Vault"]
+  HT["Homebrew Tap<br/>macOS / Linux Install"]
+
+  Y --> K
+  Y --> SB
+  Y --> SO
+  Y --> SH
+  Y --> HT
+  SO -. "Herd Immunity Pulses" .-> SB
+  K -. "Deterministic Core" .-> SB
+```
+
+| Repository | Role | Key Guarantees |
+| :--- | :--- | :--- |
+| **[`yantna/yant`](https://github.com/yantna/yant)** | Core AI-native (90/10) systems language & compiler (`v2.7.0`) | Zero-dep Rust, ISO C99, `uses [...]` capabilities, `f32`/`tensor`, PQC (`ML-KEM-768`/`X-Wing`/`ML-DSA-65`), `yant prove`, 12-tool MCP |
+| **[`yantna/kala`](https://github.com/yantna/kala)** | Deterministic, verifiable ML engine | Pure `uses []` kernels, `pre`/`post` SGD contracts, BLAKE2b-256 checkpoints, C99 `-O3` |
+| **[`yantna/seabox`](https://github.com/yantna/seabox)** | Living autonomous ML ecosystem (`v0.8.0`) | Scout/Healer/Guardian, Dream Mode, Multi-Pod Ocean, Aquarium Dashboard + WebSocket daemon |
+| **[`yantna/sonar`](https://github.com/yantna/sonar)** | Private evolving acoustic dialect (`v0.2.0`) | `X-Wing` + `ML-DSA-65` envelopes, Honey Encryption decoys, forward-secrecy ratchet, 10% Rosetta Stone |
+| **[`yantna/showcase`](https://github.com/yantna/showcase)** | Production reference applications | Zero-Trust AI Agent Sandbox (`uncertain[T]`, `Human.Approve`) & Honey Encryption Deception Vault |
+| **[`yantna/homebrew-tap`](https://github.com/yantna/homebrew-tap)** | Official Homebrew distribution | `brew install yantna/tap/yant` for macOS and Linux |
+
 ### Ecosystem Repositories
 - **[`yantna/yant`](https://github.com/yantna/yant)** — Zero-dependency Pure Rust compiler &rarr; strict ISO C99 across Linux, macOS, and Windows.
 - **[`yantna/kala`](https://github.com/yantna/kala)** — Deterministic, verifiable machine learning framework written in Yant with pure `uses []` kernels, `pre`/`post` contracts, and RFC 7693 BLAKE2b-256 tamper-proof checkpoints.
