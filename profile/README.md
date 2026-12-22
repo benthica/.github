@@ -16,7 +16,8 @@
   <a href="https://github.com/yantna/showcase">Showcase</a> &middot;
   <a href="https://github.com/yantna/homebrew-tap">Homebrew Tap</a> &middot;
   <a href="https://yantna.github.io/yant/">Docs (EN)</a> &middot;
-  <a href="https://yantna.github.io/yant/th/">คู่มือ (TH)</a>
+  <a href="https://yantna.github.io/yant/th/">คู่มือ (TH)</a> &middot;
+  <a href="https://yantna.github.io/yant/zh/">中文文档 (ZH)</a>
 </p>
 
 ---
@@ -57,3 +58,8 @@ graph LR
 - **[`yantna/sonar`](https://github.com/yantna/sonar)** — Private, generation-mutating acoustic dialect for autonomous Swimmers sealed with Yant PQC envelopes, Honey Encryption decoys, and a 10% Human Rosetta Stone.
 - **[`yantna/showcase`](https://github.com/yantna/showcase)** — Production reference apps: Zero-Trust AI Agent Sandbox (`AI.Infer` + `untrusted[T]` + `uncertain[T]` + `Human.Approve`) and Honey Encryption &amp; Canary Deception Vault.
 - **[`yantna/homebrew-tap`](https://github.com/yantna/homebrew-tap)** — Official Homebrew tap (`brew install yantna/tap/yant`) for macOS and Linux.
+
+
+### 中文简介（Simplified Chinese）
+
+**Yantna** 致力于构建面向 AI 的系统语言与可验证安全生态：核心语言 **[Yant](https://github.com/yantna/yant)**（`v2.7.0`）采用零依赖 Pure Rust 编写并直出标准 ISO C99，内置 `uses [...]` 权限边界、后量子密码学（ML-KEM-768 / X-Wing / ML-DSA-65）、`yant prove` 契约证明与 12 工具 MCP 服务器；配套项目涵盖确定性机器学习引擎 **[Kala](https://github.com/yantna/kala)**、自治 ML 生态系统 **[Seabox](https://github.com/yantna/seabox)**、私有声学密语协议 **[Sonar](https://github.com/yantna/sonar)** 以及零信任参考应用 **[Showcase](https://github.com/yantna/showcase)**。详情请参阅 [中文文档 (ZH)](https://yantna.github.io/yant/zh/)。
