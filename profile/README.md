@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/yantna/yant/main/assets/yant_banner.jpg" alt="Yant — AI-Native Systems Language" width="100%">
 </p>
 
-<h2 align="center">yantna — AI-Native Systems &amp; Provable Security</h2>
+<h2 align="center">Yant AI-Native Systems &amp; Provable Security</h2>
 
 <p align="center">
   Building <strong><a href="https://github.com/yantna/yant">Yant</a></strong>, <strong><a href="https://github.com/yantna/kala">Kala</a></strong>, and <strong><a href="https://github.com/yantna/seabox">Seabox</a></strong> — an AI-native (90/10) systems programming language, deterministic verifiable ML engine, and capability-bounded autonomous system caretaker.
