@@ -21,11 +21,11 @@
   <text x="918" y="43" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#CCFBF1">Zero-Dep Rust • ISO C99 + Cranelift JIT • PQC • Perceus RC</text>
 
   <!-- Tier 1: Core Compiler -->
-  <rect x="120" y="80" width="720" height="78" rx="10" fill="#FFFFFF" stroke="#134E4A" stroke-width="2.5"/>
-  <rect x="120" y="80" width="720" height="26" rx="9" fill="#134E4A"/>
-  <text x="480" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">LAYER 1: CORE LANGUAGE &amp; COMPILER — yantna/yant (v2.8 / v2.9)</text>
-  <text x="480" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#1E293B">Static Capabilities uses [...] • Closures &amp; Trait Bounds • linear struct • uncertain[T] • untrusted[T] • secret[T]</text>
-  <text x="480" y="147" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#475569">ISO C99 AOT + Cranelift JIT (2.8 ms) • ML-KEM-768 / X-Wing / ML-DSA-65 • BLAKE2b-256 • yant prove (SMT2) • 12-Tool MCP</text>
+  <rect x="100" y="80" width="760" height="78" rx="10" fill="#FFFFFF" stroke="#134E4A" stroke-width="2.5"/>
+  <rect x="100" y="80" width="760" height="26" rx="9" fill="#134E4A"/>
+  <text x="480" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">LAYER 1: CORE LANGUAGE &amp; COMPILER — yantna/yant (v2.9)</text>
+  <text x="480" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#1E293B">Static Capabilities uses [...] • Generics &amp; Closures • Scoped FFI("&lt;id&gt;") • linear • untrusted • secret</text>
+  <text x="480" y="147" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#475569">ISO C99 AOT + Cranelift JIT (1.37 ms) • ML-KEM-768 / X-Wing / ML-DSA-65 • yant prove (SMT2) • 12-Tool MCP</text>
 
   <!-- Connectors Tier 1 -> Tier 2 -->
   <line x1="300" y1="158" x2="300" y2="192" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
@@ -44,62 +44,72 @@
   <text x="700" y="242" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#1E293B">X-Wing + ML-DSA-65 Envelopes • Honey Decoys</text>
   <text x="700" y="262" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#B45309">Forward-Secrecy Ratchet • 10% Rosetta Stone</text>
 
-  <!-- Bus to Tier 3 -->
+  <!-- Bus to Tier 3 (6 cards: x=24,178,332,486,640,794; w=142; centers=95,249,403,557,711,865) -->
   <line x1="260" y1="278" x2="260" y2="300" stroke="#134E4A" stroke-width="2"/>
   <line x1="700" y1="278" x2="700" y2="300" stroke="#B45309" stroke-width="2"/>
-  <line x1="110" y1="300" x2="850" y2="300" stroke="#475569" stroke-width="2"/>
-  <line x1="110" y1="300" x2="110" y2="320" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
-  <line x1="295" y1="300" x2="295" y2="320" stroke="#B45309" stroke-width="2" marker-end="url(#arrow-ochre)"/>
-  <line x1="480" y1="300" x2="480" y2="320" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
-  <line x1="665" y1="300" x2="665" y2="320" stroke="#475569" stroke-width="2" marker-end="url(#arrow-teal)"/>
-  <line x1="850" y1="300" x2="850" y2="320" stroke="#B45309" stroke-width="2" marker-end="url(#arrow-ochre)"/>
+  <line x1="95" y1="300" x2="865" y2="300" stroke="#475569" stroke-width="2"/>
+  <line x1="95" y1="300" x2="95" y2="320" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <line x1="249" y1="300" x2="249" y2="320" stroke="#B45309" stroke-width="2" marker-end="url(#arrow-ochre)"/>
+  <line x1="403" y1="300" x2="403" y2="320" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <line x1="557" y1="300" x2="557" y2="320" stroke="#475569" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <line x1="711" y1="300" x2="711" y2="320" stroke="#475569" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <line x1="865" y1="300" x2="865" y2="320" stroke="#B45309" stroke-width="2" marker-end="url(#arrow-ochre)"/>
 
-  <!-- Tier 3: 5 Living Flagship Applications -->
+  <!-- Tier 3: 6 Production & Flagship Applications -->
   <!-- 1. Seabox -->
-  <rect x="24" y="324" width="172" height="104" rx="8" fill="#FFFFFF" stroke="#134E4A" stroke-width="2"/>
-  <rect x="24" y="324" width="172" height="24" rx="7" fill="#134E4A"/>
-  <text x="110" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">Seabox (v0.8)</text>
-  <text x="110" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Autonomous ML</text>
-  <text x="110" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">Multi-Pod Ocean</text>
-  <text x="110" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">Dream Mode + WS</text>
-  <text x="110" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#134E4A">Live Aquarium SVG</text>
+  <rect x="24" y="324" width="142" height="104" rx="8" fill="#FFFFFF" stroke="#134E4A" stroke-width="2"/>
+  <rect x="24" y="324" width="142" height="24" rx="7" fill="#134E4A"/>
+  <text x="95" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">Seabox (v0.9)</text>
+  <text x="95" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1E293B">Deception Sensor</text>
+  <text x="95" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">Active Tarpit</text>
+  <text x="95" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">SQLite WAL Sink</text>
+  <text x="95" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#134E4A">Multi-Pod + WS</text>
 
   <!-- 2. Glassbox -->
-  <rect x="209" y="324" width="172" height="104" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
-  <rect x="209" y="324" width="172" height="24" rx="7" fill="#B45309"/>
-  <text x="295" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">Glassbox (v0.2)</text>
-  <text x="295" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#1E293B">AI Prompt Firewall</text>
-  <text x="295" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">untrusted + secret</text>
-  <text x="295" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">Honey Tarpit Decoy</text>
-  <text x="295" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#B45309">Interactive X-Ray</text>
+  <rect x="178" y="324" width="142" height="104" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="178" y="324" width="142" height="24" rx="7" fill="#B45309"/>
+  <text x="249" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">Glassbox (v1.0)</text>
+  <text x="249" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1E293B">MCP Firewall</text>
+  <text x="249" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">untrusted + secret</text>
+  <text x="249" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">Honey Tarpit Decoy</text>
+  <text x="249" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#B45309">JSON-RPC Gateway</text>
 
-  <!-- 3. Terrarium -->
-  <rect x="394" y="324" width="172" height="104" rx="8" fill="#FFFFFF" stroke="#134E4A" stroke-width="2"/>
-  <rect x="394" y="324" width="172" height="24" rx="7" fill="#134E4A"/>
-  <text x="480" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">Terrarium (v0.1)</text>
-  <text x="480" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Conservation Arena</text>
-  <text x="480" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">linear EnergyPacket</text>
-  <text x="480" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">trait CreatureBrain</text>
-  <text x="480" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#134E4A">Pure Closure Gates</text>
+  <!-- 3. Veil -->
+  <rect x="332" y="324" width="142" height="104" rx="8" fill="#FFFFFF" stroke="#134E4A" stroke-width="2"/>
+  <rect x="332" y="324" width="142" height="24" rx="7" fill="#134E4A"/>
+  <text x="403" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">Veil (v0.1)</text>
+  <text x="403" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1E293B">Secrets Broker</text>
+  <text x="403" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">HardwareKey Seal</text>
+  <text x="403" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">linear LeaseToken</text>
+  <text x="403" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#134E4A">Zero-Oracle Honey</text>
 
-  <!-- 4. Mycelium -->
-  <rect x="579" y="324" width="172" height="104" rx="8" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
-  <rect x="579" y="324" width="172" height="24" rx="7" fill="#475569"/>
-  <text x="665" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">Mycelium (v0.1)</text>
-  <text x="665" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Zero-Trust Swarm</text>
-  <text x="665" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">linear TaskToken</text>
-  <text x="665" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">Least-Priv Agents</text>
-  <text x="665" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">Quorum + Escalate</text>
+  <!-- 4. Terrarium -->
+  <rect x="486" y="324" width="142" height="104" rx="8" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+  <rect x="486" y="324" width="142" height="24" rx="7" fill="#475569"/>
+  <text x="557" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">Terrarium (v0.1)</text>
+  <text x="557" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1E293B">Conservation Lab</text>
+  <text x="557" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">linear EnergyPacket</text>
+  <text x="557" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">trait CreatureBrain</text>
+  <text x="557" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">Pure Closure Gates</text>
 
-  <!-- 5. Amber -->
-  <rect x="764" y="324" width="172" height="104" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
-  <rect x="764" y="324" width="172" height="24" rx="7" fill="#B45309"/>
-  <text x="850" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">Amber (v0.1)</text>
-  <text x="850" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Time-Travel Replay</text>
-  <text x="850" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">BLAKE2b AmberBlock</text>
-  <text x="850" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#475569">What-If Policies</text>
-  <text x="850" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#B45309">Before/After Diff</text>
+  <!-- 5. Mycelium -->
+  <rect x="640" y="324" width="142" height="104" rx="8" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+  <rect x="640" y="324" width="142" height="24" rx="7" fill="#475569"/>
+  <text x="711" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">Mycelium (v0.1)</text>
+  <text x="711" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1E293B">Zero-Trust Swarm</text>
+  <text x="711" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">linear TaskToken</text>
+  <text x="711" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">Least-Priv Agents</text>
+  <text x="711" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">Quorum + Escalate</text>
+
+  <!-- 6. Amber -->
+  <rect x="794" y="324" width="142" height="104" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="794" y="324" width="142" height="24" rx="7" fill="#B45309"/>
+  <text x="865" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">Amber (v0.2)</text>
+  <text x="865" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1E293B">Audit &amp; Ledger</text>
+  <text x="865" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">linear AssetPacket</text>
+  <text x="865" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">ML-DSA-65 + SMT2</text>
+  <text x="865" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#B45309">What-If Replay Diff</text>
 
   <!-- Footer -->
-  <text x="480" y="454" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569">Distribution: setup-yant (GitHub Action) • homebrew-tap • scoop-bucket • showcase • All Flagships Verified rc_live() == 0</text>
+  <text x="480" y="454" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569">Distribution: setup-yant (GitHub Action) • homebrew-tap • scoop-bucket • showcase • Verified rc_live() == 0 &amp; str_rc_live() == 0</text>
 </svg>
