@@ -55,7 +55,7 @@ graph LR
 | **[`yantna/showcase`](https://github.com/yantna/showcase)** | Production reference applications | Zero-Trust AI Agent Sandbox (`uncertain[T]`, `Human.Approve`) & Honey Encryption Deception Vault |
 | **[`yantna/setup-yant`](https://github.com/yantna/setup-yant)** | Official GitHub Action & installers | `yantna/setup-yant@v1`, `install.sh`, `install.ps1` (SHA-256 verified) |
 | **[`yantna/homebrew-tap`](https://github.com/yantna/homebrew-tap)** | Official Homebrew distribution | `brew install yantna/tap/yant` for macOS and Linux |
-| **[`yantna/scoop-bucket`](https://github.com/yantna/scoop-bucket)** | Official Scoop distribution | `scoop install yant/yant` for Windows (plus WinGet manifest in `packaging/winget/`) |
+| **[`yantna/scoop-bucket`](https://github.com/yantna/scoop-bucket)** | Official Scoop distribution | `scoop install yantna/yant` for Windows (plus WinGet manifest in `packaging/winget/`) |
 
 ### Ecosystem Repositories
 - **[`yantna/yant`](https://github.com/yantna/yant)** — Zero-dependency Pure Rust compiler &rarr; strict ISO C99 across Linux, macOS, and Windows.
@@ -65,7 +65,7 @@ graph LR
 - **[`yantna/showcase`](https://github.com/yantna/showcase)** — Production reference apps: Zero-Trust AI Agent Sandbox (`AI.Infer` + `untrusted[T]` + `uncertain[T]` + `Human.Approve`) and Honey Encryption &amp; Canary Deception Vault.
 - **[`yantna/setup-yant`](https://github.com/yantna/setup-yant)** — Official GitHub Action (`yantna/setup-yant@v1`) and one-line installers (`install.sh` / `install.ps1`) with SHA-256 verification.
 - **[`yantna/homebrew-tap`](https://github.com/yantna/homebrew-tap)** — Official Homebrew tap (`brew install yantna/tap/yant`) for macOS and Linux.
-- **[`yantna/scoop-bucket`](https://github.com/yantna/scoop-bucket)** — Official Scoop bucket (`scoop install yant/yant`) for Windows (WinGet manifest in `packaging/winget/`).
+- **[`yantna/scoop-bucket`](https://github.com/yantna/scoop-bucket)** — Official Scoop bucket (`scoop install yantna/yant`) for Windows (WinGet manifest in `packaging/winget/`).
 
 
 ### 中文简介（Simplified Chinese）
