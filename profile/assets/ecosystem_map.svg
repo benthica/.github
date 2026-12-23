@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 492" width="1120" height="492">
+
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="grid-major" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#grid)"/>
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#134E4A"/>
+    </marker>
+    <marker id="arrow-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .title { font-size: 20px; font-weight: 800; fill: #134E4A; letter-spacing: 0.4px; }
+    .subtitle { font-size: 12px; font-weight: 600; fill: #475569; letter-spacing: 0.8px; }
+    .card-title { font-size: 15px; font-weight: 700; fill: #0F172A; }
+    .card-title-light { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+    .card-sub { font-size: 11.5px; font-weight: 500; fill: #475569; }
+    .card-sub-light { font-size: 11.5px; font-weight: 500; fill: #CCFBF1; }
+    .badge { font-size: 10.5px; font-weight: 700; fill: #B45309; }
+    .code { font-size: 11px; font-weight: 600; fill: #134E4A; }
+    .metric-big { font-size: 22px; font-weight: 800; fill: #134E4A; }
+    .metric-ochre { font-size: 22px; font-weight: 800; fill: #B45309; }
+    .axis-label { font-size: 11px; font-weight: 600; fill: #334155; }
+    .small-note { font-size: 10.5px; font-weight: 500; fill: #64748B; }
+  </style>
+
+  <!-- Blueprint Background -->
+  <rect width="1120" height="492" rx="12" fill="#F7F8FA"/>
+  <rect width="1120" height="492" rx="12" fill="url(#grid-major)"/>
+  <rect x="12" y="12" width="1096" height="468" rx="8" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+  <!-- Header -->
+  <rect x="32" y="28" width="6" height="36" rx="3" fill="#B45309"/>
+  <text x="48" y="45" class="font-sans title">YANTNA ECOSYSTEM ARCHITECTURE</text>
+  <text x="48" y="62" class="font-sans subtitle">LOCKSTEP AI-NATIVE SYSTEMS, VERIFIABLE ML &amp; PROVABLE SECURITY</text>
+  <line x1="32" y1="76" x2="1088" y2="76" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Core Center Block: Yant Compiler -->
+  <g filter="url(#shadow)">
+    <rect x="320" y="96" width="480" height="92" rx="10" fill="#134E4A"/>
+    <rect x="320" y="96" width="480" height="6" rx="3" fill="#B45309"/>
+    <text x="560" y="128" text-anchor="middle" class="font-sans card-title-light" style="font-size:17px;">YANT COMPILER (v2.8.0)</text>
+    <text x="560" y="149" text-anchor="middle" class="font-sans card-sub-light">Zero-Dep Pure Rust → ISO C99 + Cranelift JIT · 29,328 LOC</text>
+    <text x="560" y="170" text-anchor="middle" class="font-mono" style="font-size:11px; fill:#FDE68A;">uses [...] Capabilities · ML-KEM / X-Wing / ML-DSA · yant prove · 12-Tool MCP</text>
+  </g>
+
+  <!-- Connector Arrows from Core to 4 Ecosystem Pillars -->
+  <path d="M 410 188 L 410 212 L 160 212 L 160 236" fill="none" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M 490 188 L 490 212 L 425 212 L 425 236" fill="none" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M 630 188 L 630 212 L 695 212 L 695 236" fill="none" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M 710 188 L 710 212 L 960 212 L 960 236" fill="none" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+  <!-- Pillar 1: Kala -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="242" width="240" height="122" rx="8" fill="#FFFFFF" stroke="#134E4A" stroke-width="1.5"/>
+    <rect x="40" y="242" width="240" height="28" rx="8" fill="#E6F4F1"/>
+    <text x="56" y="261" class="font-sans card-title" style="fill:#134E4A;">KALA</text>
+    <text x="264" y="261" text-anchor="end" class="font-mono badge">Verifiable ML</text>
+    <text x="56" y="292" class="font-sans card-sub">Deterministic ML engine</text>
+    <text x="56" y="311" class="font-mono code">• Pure uses [] kernels</text>
+    <text x="56" y="329" class="font-mono code">• pre/post SGD contracts</text>
+    <text x="56" y="347" class="font-mono code">• BLAKE2b-256 checkpoints</text>
+  </g>
+
+  <!-- Pillar 2: Seabox -->
+  <g filter="url(#shadow)">
+    <rect x="305" y="242" width="240" height="122" rx="8" fill="#FFFFFF" stroke="#134E4A" stroke-width="1.5"/>
+    <rect x="305" y="242" width="240" height="28" rx="8" fill="#E6F4F1"/>
+    <text x="321" y="261" class="font-sans card-title" style="fill:#134E4A;">SEABOX</text>
+    <text x="529" y="261" text-anchor="end" class="font-mono badge">v0.8.0 · Caretaker</text>
+    <text x="321" y="292" class="font-sans card-sub">Autonomous Swimmer pods</text>
+    <text x="321" y="311" class="font-mono code">• Scout / Healer / Guardian</text>
+    <text x="321" y="329" class="font-mono code">• E247 Capability Ratchet</text>
+    <text x="321" y="347" class="font-mono code">• Deterministic replay</text>
+  </g>
+
+  <!-- Pillar 3: Sonar -->
+  <g filter="url(#shadow)">
+    <rect x="575" y="242" width="240" height="122" rx="8" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+    <rect x="575" y="242" width="240" height="28" rx="8" fill="#F1F5F9"/>
+    <text x="591" y="261" class="font-sans card-title" style="fill:#1E293B;">SONAR</text>
+    <text x="799" y="261" text-anchor="end" class="font-mono badge">v0.2.0 · Dialect</text>
+    <text x="591" y="292" class="font-sans card-sub">PQC acoustic protocol</text>
+    <text x="591" y="311" class="font-mono code">• X-Wing + ML-DSA-65</text>
+    <text x="591" y="329" class="font-mono code">• Honey Encryption decoys</text>
+    <text x="591" y="347" class="font-mono code">• 10% Human Rosetta Stone</text>
+  </g>
+
+  <!-- Pillar 4: Showcase -->
+  <g filter="url(#shadow)">
+    <rect x="840" y="242" width="240" height="122" rx="8" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+    <rect x="840" y="242" width="240" height="28" rx="8" fill="#F1F5F9"/>
+    <text x="856" y="261" class="font-sans card-title" style="fill:#1E293B;">SHOWCASE</text>
+    <text x="1064" y="261" text-anchor="end" class="font-mono badge">Reference Apps</text>
+    <text x="856" y="292" class="font-sans card-sub">Zero-trust production demos</text>
+    <text x="856" y="311" class="font-mono code">• AI Agent Sandbox</text>
+    <text x="856" y="329" class="font-mono code">• uncertain[T] + Approval</text>
+    <text x="856" y="347" class="font-mono code">• Canary Deception Vault</text>
+  </g>
+
+  <!-- Dashed inter-repo arrows (Kala -> Seabox <- Sonar) -->
+  <line x1="280" y1="303" x2="299" y2="303" stroke="#B45309" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrow-ochre)"/>
+  <line x1="575" y1="303" x2="551" y2="303" stroke="#B45309" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrow-ochre)"/>
+
+  <!-- Bottom Distribution Strip -->
+  <rect x="40" y="392" width="1040" height="76" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="60" y="416" class="font-sans" style="font-size:11.5px; font-weight:700; fill:#475569; letter-spacing:0.8px;">DISTRIBUTION &amp; CI TOOLING</text>
+  
+  <rect x="60" y="426" width="235" height="30" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="177" y="445" text-anchor="middle" class="font-mono code">yantna/setup-yant@v1</text>
+
+  <rect x="315" y="426" width="235" height="30" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="432" y="445" text-anchor="middle" class="font-mono code">brew install yantna/tap/yant</text>
+
+  <rect x="570" y="426" width="235" height="30" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="687" y="445" text-anchor="middle" class="font-mono code">scoop install yantna/yant</text>
+
+  <rect x="825" y="426" width="235" height="30" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="942" y="445" text-anchor="middle" class="font-mono code">cargo install yant-lang</text>
+
+</svg>
