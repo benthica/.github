@@ -23,9 +23,9 @@
   <!-- Tier 1: Core Compiler -->
   <rect x="100" y="80" width="760" height="78" rx="10" fill="#FFFFFF" stroke="#134E4A" stroke-width="2.5"/>
   <rect x="100" y="80" width="760" height="26" rx="9" fill="#134E4A"/>
-  <text x="480" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">LAYER 1: CORE LANGUAGE &amp; COMPILER — yantna/yant (v2.9)</text>
+  <text x="480" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">LAYER 1: CORE LANGUAGE &amp; COMPILER — yantna/isurus (v3.0.0)</text>
   <text x="480" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#1E293B">Static Capabilities uses [...] • Generics &amp; Closures • Scoped FFI("&lt;id&gt;") • linear • untrusted • secret</text>
-  <text x="480" y="147" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#475569">ISO C99 AOT + Cranelift JIT (1.37 ms) • ML-KEM-768 / X-Wing / ML-DSA-65 • yant prove (SMT2) • 12-Tool MCP</text>
+  <text x="480" y="147" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#475569">ISO C99 AOT + Cranelift JIT (1.37 ms) • ML-KEM-768 / X-Wing / ML-DSA-65 • isurus prove (SMT2) • 12-Tool MCP</text>
 
   <!-- Connectors Tier 1 -> Tier 2 -->
   <line x1="300" y1="158" x2="300" y2="192" stroke="#134E4A" stroke-width="2" marker-end="url(#arrow-teal)"/>
@@ -34,7 +34,7 @@
   <!-- Tier 2: Core Libraries & Protocols -->
   <rect x="70" y="196" width="380" height="82" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
   <rect x="70" y="196" width="380" height="26" rx="9" fill="#475569"/>
-  <text x="260" y="214" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">LAYER 2A: yantna/kala — Verifiable ML Engine</text>
+  <text x="260" y="214" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">LAYER 2A: yantna/shoal — Verifiable ML Engine</text>
   <text x="260" y="242" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#1E293B">Pure uses [] SGD Kernels • pre/post Math Contracts</text>
   <text x="260" y="262" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569">BLAKE2b-256 Checkpoints • Native C99 -O3</text>
 
@@ -111,5 +111,5 @@
   <text x="865" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#B45309">What-If Replay Diff</text>
 
   <!-- Footer -->
-  <text x="480" y="454" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569">Distribution: setup-yant (GitHub Action) • homebrew-tap • scoop-bucket • showcase • Verified rc_live() == 0 &amp; str_rc_live() == 0</text>
+  <text x="480" y="454" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569">Distribution: setup-isurus (GitHub Action) • homebrew-tap • scoop-bucket • showcase • Verified rc_live() == 0 &amp; str_rc_live() == 0</text>
 </svg>
