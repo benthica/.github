@@ -29,7 +29,7 @@
 
 | Repository | Role | Key Guarantees |
 | :--- | :--- | :--- |
-| **[`benthica/isurus`](https://github.com/benthica/isurus)** | Core AI-native (90/10) systems language (`v3.0.0`) | Zero-dep Rust, ISO C99 + Cranelift JIT (`--jit`), Closures + Trait Bounds, `uses [...]`, PQC, `isurus prove`, 12-tool MCP |
+| **[`benthica/isurus`](https://github.com/benthica/isurus)** | Core AI-native (90/10) systems language ([`v3.5.0`](https://github.com/benthica/isurus/releases/tag/v3.5.0)) | Zero-dep Rust, ISO C99 + Cranelift JIT (`--jit`), Closures + Trait Bounds, `uses [...]`, PQC, `isurus prove`, 102 stable / 13 experimental packages, 12-tool MCP |
 | **[`benthica/shoal`](https://github.com/benthica/shoal)** | Deterministic, verifiable ML engine | Pure `uses []` kernels, `pre`/`post` SGD contracts, BLAKE2b-256 checkpoints, C99 `-O3` |
 | **[`benthica/sonar`](https://github.com/benthica/sonar)** | Private evolving acoustic dialect (`v0.2.0`) | `X-Wing` + `ML-DSA-65` envelopes, Honey Encryption decoys, forward-secrecy ratchet, 10% Rosetta Stone |
 | **[`benthica/seabox`](https://github.com/benthica/seabox)** | Autonomous ML &amp; Production Deception Sensor (`v0.9.0`) | Active Tarpit, SQLite WAL Sink, Multi-Pod Ocean, `E247` Capability Ratchet, Live Aquarium WS |

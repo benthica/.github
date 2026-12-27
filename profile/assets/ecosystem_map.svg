@@ -23,7 +23,7 @@
   <!-- Tier 1: Core Compiler -->
   <rect x="100" y="80" width="760" height="78" rx="10" fill="#FFFFFF" stroke="#134E4A" stroke-width="2.5"/>
   <rect x="100" y="80" width="760" height="26" rx="9" fill="#134E4A"/>
-  <text x="480" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">LAYER 1: CORE LANGUAGE &amp; COMPILER — benthica/isurus (v3.0.0)</text>
+  <text x="480" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">LAYER 1: CORE LANGUAGE &amp; COMPILER — benthica/isurus (v3.5.0)</text>
   <text x="480" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#1E293B">Static Capabilities uses [...] • Generics &amp; Closures • Scoped FFI("&lt;id&gt;") • linear • untrusted • secret</text>
   <text x="480" y="147" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#475569">ISO C99 AOT + Cranelift JIT (1.37 ms) • ML-KEM-768 / X-Wing / ML-DSA-65 • isurus prove (SMT2) • 12-Tool MCP</text>
 
