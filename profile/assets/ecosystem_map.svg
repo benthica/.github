@@ -111,5 +111,5 @@
   <text x="865" y="416" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#B45309">What-If Replay Diff</text>
 
   <!-- Footer -->
-  <text x="480" y="454" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569">Distribution: setup-isurus (GitHub Action) • homebrew-tap • scoop-bucket • showcase • Verified rc_live() == 0 &amp; str_rc_live() == 0</text>
+  <text x="480" y="454" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569">Distribution &amp; Index: registry (39 pkgs) • setup-isurus • homebrew-tap • scoop-bucket • showcase • Verified rc_live() == 0</text>
 </svg>
