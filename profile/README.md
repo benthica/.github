@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/benthica/.github/main/profile/assets/benthica_banner.jpg" alt="Benthica — AI-Native Systems & Provable Security" width="100%">
+  <img src="https://raw.githubusercontent.com/benthica/.github/main/profile/assets/brand/banner.jpg" alt="Benthica — AI-Native Systems & Provable Security" width="100%">
 </p>
 
 <h2 align="center">Isurus AI-Native Systems &amp; Provable Security</h2>
